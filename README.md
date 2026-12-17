@@ -2,18 +2,20 @@
 
 轻量的 Windows 本地剪贴板管理器，让复制过的文字、链接、图片和文件随时可找、可用。
 
-**[下载便携版](https://github.com/j1903059993/Clasp-Releases/releases/download/v1.0.10/Clasp-v1.0.10-windows-x64.zip)** · **[下载安装版](https://github.com/j1903059993/Clasp-Releases/releases/download/v1.0.10/Clasp-Setup-v1.0.10-windows-x64.exe)** · **[使用说明](docs/USAGE.md)** · **[反馈问题](https://github.com/j1903059993/Clasp-Releases/issues)**
+**[下载便携版](https://github.com/j1903059993/Clasp-Releases/releases/download/v1.0.11/Clasp-v1.0.11-windows-x64.zip)** · **[下载安装版](https://github.com/j1903059993/Clasp-Releases/releases/download/v1.0.11/Clasp-Setup-v1.0.11-windows-x64.exe)** · **[使用说明](docs/USAGE.md)** · **[反馈问题](https://github.com/j1903059993/Clasp-Releases/issues)**
+
+![拾贴面板演示](docs/images/preview.png)
 
 ## 下载与运行
 
-当前版本 **1.0.10**。
+当前版本 **1.0.11**。
 
 - **便携版**：下载 ZIP，解压到可写入的文件夹，双击 `Clasp.exe`。
 - **安装版**：运行 Setup，按向导选择安装目录和快捷方式，完成后启动。
 
 支持 **Windows 10/11 x64**，需要 **.NET Framework 4.8**。程序暂未进行代码签名。请下载应用附件；`Source code (zip)` 仅包含公开下载仓库的说明文件，不是应用源码。
 
-白色毛玻璃面板，透明度可调范围 0%–50%，默认 10%。动画默认关闭，可在设置中选择底部滑入或轻盈缩放。[查看更新日志](CHANGELOG.md)。
+面板透明度和模糊程度均可在 0%–100% 之间调节，默认值分别为 20% 和 55%。动画默认关闭，可在设置中选择底部滑入或轻盈缩放。[查看更新日志](CHANGELOG.md)。
 
 ## 可以做什么
 
@@ -21,7 +23,7 @@
 - 固定常用内容，使用快捷键快速粘贴。
 - 预览图片，支持缩放、拖动和最大化。
 - 保存文件副本，原文件移动后仍可使用已备份的内容。
-- 自定义唤醒快捷键、面板透明度、数据目录、动画和开机自启。
+- 自定义唤醒快捷键、面板透明度、模糊程度、数据目录、动画和开机自启。
 
 默认按 **Alt + V** 打开面板，单击卡片或按 **Enter** 粘贴，按 **Esc** 收起。快捷键冲突时可在设置中修改。
 
